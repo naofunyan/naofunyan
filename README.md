@@ -27,7 +27,7 @@
 # 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats-swart-zeta-57.vercel.app/api?username=naofunyan&show_icons=true&theme=tokyonight" alt="naofunyan's GitHub stats" width="400" />
+  [![Naofunyan's GitHub stats](https://github-stats-extended.vercel.app/api?username=naofunyan)](https://github.com/stats-organization/github-stats-extended)
   <img src="https://github-readme-stats-swart-zeta-57.vercel.app/api/top-langs/?username=naofunyan&layout=compact&theme=tokyonight&hide=html,css" alt="Top Langs" width="305" />
 </div>
 
