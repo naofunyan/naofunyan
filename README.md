@@ -26,8 +26,22 @@
 
 # 📊 GitHub Stats
 
-![Naofunyan's GitHub stats](https://github-stats-extended.vercel.app/api?username=naofunyan&show_icons=true)
-![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=naofunyan&layout=compact)
+<p align="center">
+  <a href="https://github-stats-extended.vercel.app/api?username=naofunyan"><picture><source
+    srcset="https://github-stats-extended.vercel.app/api?username=naofunyan&theme=dark_github"
+    media="(prefers-color-scheme: dark)"
+  /><img
+    height="200"
+    src="https://github-stats-extended.vercel.app/api?username=naofunyan&theme=light_github"
+  /></picture></a>
+  <a href="https://github-stats-extended.vercel.app/api/top-langs?username=naofunyan&layout=compact&langs_count=8&card_width=320"><picture><source
+    srcset="https://github-stats-extended.vercel.app/api/top-langs?username=naofunyan&layout=compact&langs_count=8&card_width=320&theme=dark_github"
+    media="(prefers-color-scheme: dark)"
+  /><img
+    height="200"
+    src="https://github-stats-extended.vercel.app/api/top-langs?username=naofunyan&layout=compact&langs_count=8&card_width=320&theme=light_github"
+  /></picture></a>
+</p>
 
 # 🐍 Contribution Snake
 
