@@ -8,7 +8,7 @@
 
 🏗️ I design and build whatever sparks my curiosity - if an idea won't leave me alone, I'll see it through to the end.
 
-💽 My latest project is [PocketDrop](https://github.com/naofunyan/PocketDrop) - a Windows utility that delivers a seamless drag-and-drop experience with powerful built-in tools.
+💽 My latest project is [BookCover](https://github.com/naofunyan/BookCover) - an open-source screensaver utility for Onyx BOOX devices.
 
 🎯 I'm currently learning and improving my skills in **Cybersecurity**.
 
